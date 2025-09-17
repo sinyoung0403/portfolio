@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Noto+Serif+Old+Uyghur&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Song+Myung&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+
+/* 기본 세팅 */
+body{
+  margin:auto;
+  font-family: "Song Myung", serif;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  background-color: #8d6a70;
+}
+
+ul {
+  list-style: none;
+}
+
+fieldset {
+  border: none;
+}
+
+
+/* 폼 적어주는 부분 CSS */
+.form-group{
+  width: 100%;
+  padding:20px;
+}
+.form_01{
+  width: 100%;
+  box-sizing: border-box; 
+
+}
+
+.form_01 label{
+  font-size:20px;
+  font-weight: 700;
+  color:#3b3b3b;
+  text-shadow: 1px 1px 10px #a1a1a1;
+}
+
+.form_01 input,
+.form_01 textarea {
+  width: 90%;
+  border: none; 
+  border-bottom: 2px solid black;
+  outline: none;
+  margin-top: 10px;
+  box-sizing: border-box; 
+}
+
+.form-group textarea {
+  height: 100px; /* textarea 크기를 명확하게 설정 */
+}
+
+
+button,
+input[type="reset"] {
+  font-family: "Song Myung", serif;
+  font-size: 20px;
+  border:none;
+  width: 40%;
+  height: 40px;
+  align-items: center;
+}
+
+.button-group {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start; /* 왼쪽 정렬 */
+  gap: 10px; /* 버튼 사이 간격 */
+
+}
+
+
+/* div css */
+
+.flex_project-01{
+  width: 25vw; 
+  text-align: left;
+  line-height: 40px;
+  border-radius: 10px;
+  margin:20px;
+  border:none;  
+  background-color: #ffffff;
+  box-shadow: 5px 5px 10px rgba(60, 46, 48, 0.9);
+}
+
+.flex_project-02{
+  width: 25vw; 
+  text-align: left;
+  line-height: 40px;
+  border-radius: 10px;
+  margin:20px;
+  padding:20px;
+  border:none;
+  background-color: #ffffff;
+  box-shadow: 5px 5px 10px rgba(60, 46, 48, 0.9);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column; /* 필드를 세로로 정렬 */
+
+  margin:20px;
+  border-radius: 10px;
+}
+
+
+/* project_02 부분 글씨 수정 */
+.flex_project-02 h3{
+  font-size: 30px;
+  text-align: center;
+  font-family: "PT Serif", serif;
+  font-weight: 700;
+  text-shadow: 5px 5px 10px #808080;
+}
+
+.flex_project-02 p{
+  font-size:20px;
+  font-weight: 500;
+  color:#535151
+}
+
+.flex_project-02-add{
+  margin-top: 30px;
+  margin:20px;
+  font-size:15px;
+  text-align: center;
+  line-height:50px;
+  vertical-align: middle;
+}
+
+.flex_project-02-add i{
+    vertical-align: middle;
+}
+
+.flex_project-02-contact{
+  height: 50%;
+}
+
+
+
+/*****************************/
+/***footer***/
+/*****************************/
+
+footer{
+  background-color: whitesmoke;
+  padding-left:10%;
+  padding-top:10px;
+  padding-bottom:10px;
+  color: #808080;
+  font-size: 11px;
+}
+footer p {
+  margin-top: 0; margin-bottom: 0;   
+}
+footer a {
+  display: inline-block;
+  margin: 0 20px 10px 20px;
+  color: #808080; font-size: 11px;
+}
+footer p span {
+  display: inline-block;
+  margin-left: 20px;
+}

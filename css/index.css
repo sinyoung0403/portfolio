@@ -1,0 +1,555 @@
+/* 폰트 */
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Noto+Serif+Old+Uyghur&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Song+Myung&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Oriya:wght@400..700&family=Noto+Serif:ital,wght@1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Oriya:wght@400..700&family=Noto+Serif:ital,wght@1,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+*{
+  margin:0;
+  padding:0;
+}
+
+/*******************/
+/* Section 01 */
+/*******************/
+
+/*Section 01 부분 기본 설정*/
+.Home {
+  display:flex;
+  float:left;
+  width:100%;
+  background-color: #073e65;
+}
+
+/* Home-Intro 부분*/
+.Home-intro {
+  justify-content: right;
+  align-content: center;
+  text-align: right;
+  height: 500px;
+  width: 50%;
+  line-height: 60px;
+}
+
+/* Home-intro p1 */
+#Home-intro-p1 {
+  font-size: 30px;
+  font-weight: bold;
+  color: whitesmoke;
+  text-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* Home-intro p2 */
+#Home-intro-p2 {
+  font-size: 90px;
+  font-weight: bolder;
+  color:#8f8080;
+  text-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* Home-intro p3 */
+#Home-intro-p3 {
+  font-size: 80px;
+  font-weight: bolder;
+  color:#a19494;
+  text-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* 버튼 요소 */
+.btn {
+  font-family: "PT Serif", serif;
+  font-weight: 700;
+  text-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+  font-size:20px;
+  color:whitesmoke;
+  width: 300px;
+  height: 45px;
+  align-items: center;
+  border: 2px solid #ededed;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+  margin-top:30px;
+  margin-right: 20px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 5px 5px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* 버튼 클릭 시 이벤트 */
+.btn:hover {
+  box-shadow:
+  7px 7px 10px 0px #fff9; 
+}
+
+
+/*img 부분*/
+.Home-img{
+  margin-left: 50px;
+  width:50%; 
+  display:flex;
+} 
+
+/* img 크기 */
+.Home-img img{
+  width: 500px;
+  height: 500px;
+}
+
+/*******************/
+/* Section 02 */
+/* About Me */
+/*******************/
+
+
+/*제목*/
+.AboutMe h1{
+  font-family: "PT Serif", serif;
+  align-items: center;
+  text-align: center;
+  margin-bottom:20px;
+  font-size: 70px;
+
+}
+.AboutMe{
+  display: inline-block;
+  width: 100%;
+  background-color: #e3d1ad;
+}
+/*About Me 글 쓸 부분*/
+
+#am_introduce{
+  display:flex;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+#am_introduce_a{
+  color:#483f38;
+  width:50%;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+#am_introduce_a_men p{
+  color:#534538;
+  font-size:18px;
+  font-family: "Song Myung", serif; 
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+
+/*이미지크기조정*/
+#am_introduce_b {
+  width:50%;
+  display:flex;
+  justify-content: left;
+  padding-left: 50px; 
+  align-items: center;
+  height: 450px;
+}
+#am_introduce_b_img{
+  width: 450px;  
+  height: 450px;
+}
+
+#am_introduce_a{
+  display:flex;
+  justify-content: right;
+  align-items: center;
+  width:50%;
+}
+#am_introduce_a_men{
+  align-items: center;
+  width: 500px;
+}
+
+
+/*원형으로 3개, 글 적을 것.*/
+#circle_space {
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  width:100%;
+  gap: 5em;
+}
+
+/*원형으로 표현*/
+.am_cir {
+  border-radius: 50%;
+  width: 250px;
+  height: 250px; 
+  font-size: 24px;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+  /*background: linear-gradient(to top, #feada6 0%, #f5efef 100%); /* 그라데이션 색상 */
+  background:  #a0885c;
+  margin-bottom:20px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+/*이미지 삽입*/
+#am_cir_img {
+  font-size: 150px;
+  color:rgb(209, 209, 209);
+  /*background: linear-gradient(to top, #feada6 0%, #f5efef 100%); /* 그라데이션 색상 */
+  /*-webkit-background-clip: text; /* 텍스트에 배경 색상 클리핑 */
+  /* color: transparent; /* 텍스트 색상 투명하게 설정 */
+  display:inline-flex;
+  /*이미지들 가운데 정렬*/
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 250px; 
+  border-radius: 50%;
+  font-weight: lighter;
+}
+ 
+
+.am_man{
+  text-align: center; 
+  width: 250px;
+  color:rgb(85, 79, 76);
+}
+.am_man h2{
+  color:#483f38;
+}
+.am_man p{
+  align-items:flex-start;
+  font-family: "Song Myung", serif; 
+}
+
+/*******************/
+/* Section 02 */
+/* mbti */
+/*******************/
+#mbti-head{
+  margin-top: 50px;
+  display: flex;
+  width: 100%;
+  align-items:center;
+  justify-content: center;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+#mbti-head > h2{
+  font-size: 60px;
+  color:#483f38;
+}
+
+.mbti {
+  display: inline-block;
+  width: 100%;
+  background-color: #e3d1ad;
+}
+
+#table-div {  
+  padding:30px;
+  display: flex;
+  align-items:center;
+  justify-content: center;
+}
+
+.mbti div table {
+  border-collapse: collapse; 
+  width: 50%;
+  margin: auto;
+  border: 5px solid transparent; /* 테이블 바깥 테두리 투명 */
+  background-clip: padding-box;
+}
+
+.mbti div table td{
+  border: 3px solid black; /* 내부 테두리 */
+  text-align: center;
+  padding: 20px;
+} 
+
+.mbti div table td h2 {
+  color:#483f38;
+  font-weight: 100px;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.mbti div table p{
+  font-family: "Song Myung", serif; 
+
+} 
+
+/*******************/
+/* Section 03 */
+/* skill */
+/*******************/
+
+.skill{
+  display: inline-block;
+  width: 100%;
+  background-color: #e3d1ad;
+  padding-top: 50px;
+  padding-bottom: 100px;
+}
+
+
+
+#skill-head{  
+  margin-top: 50px;
+  display: flex;
+  width: 100%;
+  align-items:center;
+  justify-content: center;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+#skill-head h2{
+  font-size: 60px;
+  color:#483f38;
+  margin-bottom: 20px;
+}
+
+#skill-logo{
+  border-radius: 20px;
+  width: 50%; /* 너비 설정 */
+  margin: 0 auto; /* 좌우 마진을 자동으로 설정해 가운데 정렬 */
+  padding: 10px;
+  background-color:#a0885c;
+  text-align: center;
+  padding:30px;
+  font-family: "Song Myung", serif; 
+}
+
+
+#skill-logo> p{
+  color:#ededed;
+  font-family: "Song Myung", serif; 
+  font-size: 30px;
+  line-height: 1.5;
+  font-style:bold;
+}
+
+
+#skill-logo >p> i{
+  color:#ededed;
+  font-size: 40px;
+  vertical-align: -7px;
+}
+
+
+/****************************/
+/*Section 03* /
+/*Certifications* /
+/****************************/
+
+
+.Certifications{
+  background-color: rgb(250, 204, 155);
+  font-family: "Song Myung", serif;
+
+}
+
+
+.grid_container a {
+
+  text-decoration: none; /* 밑줄 없애기 */
+  color:rgb(250, 204, 155);
+}
+
+.Certifications_container p, h2{
+  font-weight: bold;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Certifications_container p{
+  font-family: "Song Myung", serif;
+  font-size:20px;
+  color: rgb(156, 133, 86);
+}
+
+.Certifications_container h2{
+  color:#ffffff;
+  margin-bottom: 1em;
+  text-shadow: 4px 4px 5px rgba(156, 133, 86, 0.766);
+  font-family: "PT Serif", serif;
+  font-weight: 700;
+  font-size:50px;
+  font-weight: 700;
+  font-style: bolder;
+  font-style: italic;
+}
+
+
+.grid_container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 두 개의 컬럼 */
+  grid-template-rows: repeat(2, 1fr);   /* 두 개의 행 */
+  gap: 30px; /* 박스 간의 간격 */
+  width: 1000px; /* 전체 박스 크기 */
+  margin: auto;
+}
+
+.box blockquote {
+  font-size: 20px;
+}
+
+.box h3{
+  font-family: "Song Myung", serif; 
+  text-shadow: 2px 2px 4px rgba(137, 137, 137, 0.2);
+  font-size: 30px;
+  margin-bottom:10px;
+
+}
+.box {
+  line-height: 40px;
+  font-family: "Song Myung", serif;
+  background-color: rgb(255, 255, 255);
+  border-radius: 25px;
+  height: 230px;
+  padding: 15px;
+  text-align: center;
+  justify-content: center; /* 수평 가운데 정렬 */
+  align-items: center; /* 수직 가운데 정렬 */
+  color: rgb(228, 191, 116);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1), 0 6px 6px rgba(0, 0, 0, 0.05);
+}
+
+.box blockquote{
+  font-family: "Song Myung", serif;
+}
+
+
+
+/****************************/
+/*Section 04* /
+/*prfoject* /
+/****************************/
+
+.project{
+  background-color: rgb(159,199,190);
+  
+}
+.flex-container{
+  padding:60px;
+  text-align: center;
+}
+#project_subject{
+  color:#ffffff;
+  margin-bottom: 1em;
+  text-shadow: 4px 4px 5px rgba(57, 94, 47, 0.766);
+  font-family: "PT Serif", serif;
+  font-weight: 700;
+  font-size:50px;
+  font-weight: 700;
+  font-style: bolder;
+  font-style: italic;
+}
+#project_ha{
+  font-family: "Song Myung", serif;
+  font-size:20px;
+  color: rgb(76, 111, 118);
+}
+
+
+#project_h1{
+  font-size:40px;
+  color:rgb(42, 61, 65);
+}
+
+.flex-container-box {
+  padding:20px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.flex-container-box >div{
+  margin:10px;
+  text-align: center;
+  font-family: "Song Myung", serif;
+
+}
+
+.flex-container-box >div >h3{
+  font-size:25px;
+  color:rgb(55, 80, 85);
+  text-shadow: 2px 2px 10px rgba(69, 69, 69, 0.5);
+}
+
+.flex-container-box >div >p{
+  padding:20px;
+  text-align: left;
+  font-size:20px;
+  color:rgb(76, 111, 118);
+}
+
+.flex-container-box >div >img{
+  width:25vw; 
+  height: 25vw;
+  border-radius: 25px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+#flex_project-01{
+  width:25vw; 
+  height: 25vw;
+}
+
+#flex_project-04{
+  width: 25vw; 
+  height: 25vw;
+}
+
+#flex_project-03{
+  width:60%;
+  height: 25vw;
+  padding:20px;
+  border-radius: 25px;
+  background-color:   rgba(204, 204, 204, 0.377);
+}
+
+#flex_project-02{
+  width:60%;
+  height: 25vw;
+  padding:20px;
+  border-radius: 25px;
+  background-color:   rgba(204, 204, 204, 0.377);
+}
+
+.flex-container-box >div>  p {
+  font-family: "Song Myung", serif;
+}
+.flex-container-box >div>  h3 {
+  font-family: "Song Myung", serif;
+}
+
+
+/*****************************/
+/***footer***/
+/*****************************/
+
+footer{
+  background-color: whitesmoke;
+  padding-left:10%;
+  padding-top:10px;
+  padding-bottom:10px;
+  color: #808080;
+  font-size: 11px;
+}
+footer p {
+  margin-top: 0; margin-bottom: 0;   
+}
+footer a {
+  text-decoration: none; /* 밑줄 없애기 */
+  display: inline-block;
+  margin: 0 20px 10px 20px;
+  color: #808080; 
+  font-size: 11px;
+}
+footer p span {
+  display: inline-block;
+  margin-left: 20px;
+}
